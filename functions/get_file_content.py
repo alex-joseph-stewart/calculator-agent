@@ -17,7 +17,7 @@ def get_file_content(working_directory, file_path):
         else:
             content = f"Result for '{file_path}' file:\n"
 
-        with open(file_path, "r") as f:    
+        with open(target_file, "r") as f:    
             
             MAX_CHARS = 1000
 
