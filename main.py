@@ -36,7 +36,7 @@ responseTokens = response.usage_metadata.candidates_token_count
 
 if args.verbose:
     print(f"User prompt: {args.user_prompt}")
-    print(f"Prompt tokesn: {promptTokens}")
+    print(f"Prompt tokens: {promptTokens}")
     print(f"Response tokens: {responseTokens}")
     print(f"Response: {response.text}")
 else:
