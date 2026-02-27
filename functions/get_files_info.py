@@ -12,7 +12,7 @@ def get_files_info(working_directory, directory="."):
    
         if not os.path.isdir(target_dir):
             return f'Error: "{directory}" is not a directory'
-        
+
         if directory == ".":
             result = "Result for current directory:\n"
         else:
