@@ -7,7 +7,7 @@ def print_case(working_directory: str, file_path: str) -> None:
 
 def main() -> None:
     print_case("calculator", "lorem.txt")
-    print_case(get_file_content("calculator", "main.py")))
+    print_case(get_file_content("calculator", "main.py"))
     print_case(get_file_content("calculator", "pkg/calculator.py"))
     print_case(get_file_content("calculator", "/bin/cat"))
     print_case(get_file_content("calculator", "pkg/does_not_exist.py"))
